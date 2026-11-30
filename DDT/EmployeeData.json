@@ -1,0 +1,20 @@
+{
+    "Login": {
+        "URL": "https://opensource-demo.orangehrmlive.com/web/index.php/auth/login",
+        "Username": "Admin",
+        "Password": "admin123"
+    },
+
+    "Employee": {
+        "FirstName": "Monisha",
+        "MiddleName": "test",
+        "LastName": "test",
+        "LoginID":"0903"
+    },
+
+    "JobDetails": {
+        "JobTitle": "Account Assistant",
+        "Department": "Administration",
+        "EmploymentStatus": "Full-Time Contract"
+    }
+}
